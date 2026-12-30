@@ -29,9 +29,11 @@ location = st.selectbox("Select Location", locations)
 
 total_sqft = st.number_input(
     "Total Square Feet",
-    min_value=300.0,
-    max_value=10000.0,
-    value=1200.0
+    min_value=300,
+    max_value=10000,
+    value=1200,
+    step=1,
+    format="%d"
 )
 
 bhk = st.number_input("BHK", min_value=1, max_value=20, value=2)
